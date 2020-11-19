@@ -1,5 +1,5 @@
 ## Installation
-As of now, *FineMAV* can only run on Linux. 
+As of now, the *FineMAV* program can only run on Linux. 
 
 ### GitHub
 First, clone this repository.
